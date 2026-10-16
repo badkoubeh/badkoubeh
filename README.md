@@ -8,7 +8,7 @@ I work on reinforcement learning post-training, and I build open measurement too
 
 ### Projects
 
-- **[marginkit](https://github.com/badkoubeh/marginkit)** — model-agnostic dose-response threshold estimation: σ\* with profile-likelihood and Fieller intervals, right-censoring handled. No GPU, no ML dependency.
+- **[robustmargin](https://github.com/robustmargin/robustmargin)** — model-agnostic dose-response threshold estimation: σ\* with profile-likelihood and Fieller intervals, right-censoring handled. No GPU, no ML dependency.
 - **marginbench** *(in development)* — an open-loop robustness report card for open-weight driving policies, with degradation axes calibrated to IMU and GNSS datasheets.
 - **[zeta-bench](https://github.com/badkoubeh/zeta-bench)** — a reproducible robustness benchmark for RL, MPC, LQR, world-model, and PID controllers across a physics-grounded disturbance matrix.
 
