@@ -18,13 +18,14 @@ My interest in RL goes back to 2015, when deep RL was taking off, well before RL
 - **Reinforcement learning (University of Alberta, 2016–2020).** After my thesis defence I stayed close to the University of Alberta and Richard Sutton's work: I attended his workshops, talks and classes, and read his book and papers, while working full-time in industry.
 - **Language models (Simon Fraser University, 2020–2022).** I went to SFU to study modern language models, LLMs and NLP.
 - **Industry (since 2016).** I've built large-scale engineering systems in production while following RL research. RL has now moved from research labs into how models are trained, and I'm bringing that production experience back to RL research.
-- **World models (DreamerV3).** DreamerV3 learns a model of its environment and trains its policy inside that model. For me it connected RL back to control theory, where a controller is designed against a model of the system and has to stay robust when the real system differs from that model. zeta-bench puts world-model controllers through the same disturbances as RL, MPC, LQR and PID controllers.
 
 ### Research question
 
 **Can RL post-training make a model robust to scenarios it never saw during training, and how do we measure whether it did?**
 
-The idea comes from my control theory background. Control engineers don't trust an imperfect model alone. They measure the *robustness margin*: how far conditions can degrade before the system fails. Learned models are usually reported differently, as accuracy under nominal conditions or at a few fixed perturbation levels. That says little about where a model breaks or whether training moved that point.
+The idea comes from my control theory background, where a controller is designed against a model of the system and has to stay robust when the real system differs from it. World-model RL such as DreamerV3, which trains a policy inside a learned model of its environment, faces the same problem, and so do RL post-trained models meeting conditions they never saw in training.
+
+Control engineers don't trust an imperfect model alone. They measure the *robustness margin*: how far conditions can degrade before the system fails. Learned models are usually reported differently, as accuracy under nominal conditions or at a few fixed perturbation levels. That says little about where a model breaks or whether training moved that point.
 
 My approach:
 
