@@ -17,7 +17,7 @@ My interest in RL goes back to 2015, when deep RL was taking off, well before RL
 - **Robust control (MSc, University of Calgary, 2016).** My thesis designed a robust controller for a thermodynamic system and used a learned policy to make the controller more robust, an approach I adapted from RL research papers of the time.
 - **Reinforcement learning (University of Alberta, 2016–2020).** After my thesis defence I stayed close to the University of Alberta and Richard Sutton's work: I attended his workshops, talks and classes, and read his book and papers, while working full-time in industry.
 - **Language models (Simon Fraser University, 2020–2022).** I went to SFU to study modern language models, LLMs and NLP.
-- **Industry (ten years).** I built large-scale engineering systems in production while following RL research. RL has now moved from research labs into how models are trained, and I'm bringing that production experience back to RL research.
+- **Industry (since 2016).** I've built large-scale engineering systems in production while following RL research. RL has now moved from research labs into how models are trained, and I'm bringing that production experience back to RL research.
 - **World models (DreamerV3).** DreamerV3 learns a model of its environment and trains its policy on imagined rollouts inside that model. That links RL back to the model-based thinking of control theory, and it's why zeta-bench benchmarks world-model controllers alongside RL, MPC, LQR and PID.
 
 ### Research question
