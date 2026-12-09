@@ -8,7 +8,7 @@
 
 - **Now:** Lead Research Engineer for the AI platform at Forge. I lead a team of AI engineers and drive the research engineering effort, including RL post-training and evaluation for agentic workflows.
 - **Research:** As an independent project, I study the robustness of learned and RL post-trained models, and I'm turning this work into a research paper.
-- **Next:** I'm looking for a research engineering role where I can focus on reinforcement learning research and building RL agents.
+- **Collaboration:** I'm looking for research collaborators on RL post-training and model robustness.
 
 ### Where this comes from
 
