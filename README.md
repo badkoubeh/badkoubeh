@@ -18,7 +18,7 @@ My interest in RL goes back to 2015, when deep RL was taking off, well before RL
 - **Reinforcement learning (University of Alberta, 2016–2020).** After my thesis defence I stayed close to the University of Alberta and Richard Sutton's work: I attended his workshops, talks and classes, and read his book and papers, while working full-time in industry.
 - **Language models (Simon Fraser University, 2020–2022).** I went to SFU to study modern language models, LLMs and NLP.
 - **Industry (since 2016).** I've built large-scale engineering systems in production while following RL research. RL has now moved from research labs into how models are trained, and I'm bringing that production experience back to RL research.
-- **World models (DreamerV3).** DreamerV3 learns a model of its environment and trains its policy on imagined rollouts inside that model. That links RL back to the model-based thinking of control theory, and it's why zeta-bench benchmarks world-model controllers alongside RL, MPC, LQR and PID.
+- **World models (DreamerV3).** DreamerV3 learns a model of its environment and trains its policy inside that model. For me it connected RL back to control theory, where a controller is designed against a model of the system and has to stay robust when the real system differs from that model. zeta-bench puts world-model controllers through the same disturbances as RL, MPC, LQR and PID controllers.
 
 ### Research question
 
