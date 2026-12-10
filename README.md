@@ -1,6 +1,6 @@
 # Babak Badkoubeh
 
-**RL engineer** · AI safety research on the robustness of RL post-trained models: how RL post-training can make a model hold up in scenarios it never saw in its training data, and how to measure that with confidence intervals. Expertise in RL post-training, robustness evaluation and statistical threshold estimation, for any learned model or policy.
+**Lead Applied Research Engineer** · AI safety research on the robustness of RL post-trained models: how RL post-training can make a model hold up in scenarios it never saw in its training data, and how to measure that with confidence intervals. Expertise in RL post-training, robustness evaluation and statistical threshold estimation, for any learned model or policy.
 
 🌐 **[badkoubeh.github.io](https://badkoubeh.github.io)** · [Research](https://badkoubeh.github.io/research/) · [Now](https://badkoubeh.github.io/now/) · [LinkedIn](https://www.linkedin.com/in/babakbadkoubeh)
 
