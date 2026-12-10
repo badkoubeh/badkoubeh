@@ -6,7 +6,7 @@
 
 ### About me
 
-- **Now:** Lead Research Engineer for the AI platform at Forge. I lead a team of AI engineers and drive the research engineering effort, including RL post-training and evaluation for agentic workflows.
+- **Now:** Lead Applied AI Engineer for the AI platform at Forge. I lead a team of AI engineers and drive the research engineering effort, including RL post-training and evaluation for agentic workflows.
 - **Research:** As an independent project, I study the robustness of learned and RL post-trained models, and I'm turning this work into a research paper.
 - **Collaboration:** I'm looking for research collaborators on RL post-training and model robustness.
 
@@ -17,7 +17,7 @@ My intuition for RL and robustness is rooted in the experience below. My interes
 - **Robust control (MSc, University of Calgary, 2016).** My thesis designed a robust controller for a thermodynamic system and used a learned policy to make the controller more robust, an approach I adapted from RL research papers of the time.
 - **Reinforcement learning (University of Alberta, 2016–2020).** After my thesis defence I stayed close to the University of Alberta and Richard Sutton's work: I attended his workshops, talks and classes, and read his book and papers, while working full-time in industry.
 - **Language models (Simon Fraser University, 2020–2022).** I went to SFU to study modern language models, LLMs and NLP.
-- **Industry (since 2016).** I've built large-scale engineering systems in production while following RL research. RL has now moved from research labs into how models are trained, and I'm bringing that production experience back to RL research.
+- **Industry (since 2016).** I've built large-scale engineering systems in production while following RL research. RL has now moved from research labs into how models are trained, and I'm bringing that production experience and RL intuition back to RL post-training of LLMs.
 
 ### Research question
 
